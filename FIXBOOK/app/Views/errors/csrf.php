@@ -1,0 +1,1 @@
+<section class="empty-state panel"><span class="empty-icon">↻</span><h1>Your session expired</h1><p>Refresh the page and submit the form again.</p><a class="button button-primary" href="<?= e(route_url('/login')) ?>">Continue</a></section>

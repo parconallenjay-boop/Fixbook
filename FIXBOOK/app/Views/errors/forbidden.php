@@ -1,0 +1,1 @@
+<section class="empty-state panel"><span class="empty-icon">↗</span><h1>Provider access required</h1><p>Category and expense management is available to service providers.</p><a class="button button-primary" href="<?= e(route_url('/login')) ?>">Go to sign in</a></section>
